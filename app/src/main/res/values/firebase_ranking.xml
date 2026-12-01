@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Filled with the Android registration from Firebase CLI, never a web app ID. -->
+    <string name="firebase_ranking_app_id" translatable="false">1:372693243013:android:a4e5f9409bc520e906c5ec</string>
+    <string name="firebase_ranking_api_key" translatable="false">AIzaSyDn4DuB-LWdvg0K_iApz2Fw_Sqqxdhp528</string>
+</resources>

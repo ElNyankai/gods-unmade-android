@@ -4,32 +4,33 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.sixseven.godsunmade.data.model.Player
 import com.sixseven.godsunmade.data.repository.LeaderboardRepository
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.launch
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onStart
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.flow.update
 
-// estados del top: cargando, lista con podio o error
 sealed interface LeaderboardUiState {
     data object Loading : LeaderboardUiState
-    data class Success(val podio: List<Player>, val resto: List<Player>) : LeaderboardUiState
+    data class Success(val podio: List<Player>, val resto: List<Player>, val fromCache: Boolean = false) : LeaderboardUiState
     data class Error(val mensaje: String) : LeaderboardUiState
 }
 
-// pide los jugadores y separa los 3 primeros del resto
-class LeaderboardViewModel(private val repository: LeaderboardRepository) : ViewModel() {
-    private val _uiState = MutableStateFlow<LeaderboardUiState>(LeaderboardUiState.Loading)
-    val uiState: StateFlow<LeaderboardUiState> = _uiState
+// WhileSubscribed detaches Firestore when the screen is no longer observed.
+@OptIn(ExperimentalCoroutinesApi::class)
+class LeaderboardViewModel(repository: LeaderboardRepository) : ViewModel() {
+    private val retry = MutableStateFlow(0)
+    val uiState: StateFlow<LeaderboardUiState> = retry.flatMapLatest {
+        repository.observePlayers()
+            .map { snapshot -> LeaderboardUiState.Success(snapshot.players.take(3), snapshot.players.drop(3), snapshot.fromCache) as LeaderboardUiState }
+            .onStart { emit(LeaderboardUiState.Loading) }
+            .catch { emit(LeaderboardUiState.Error(it.message ?: "No se pudo cargar el ranking")) }
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), LeaderboardUiState.Loading)
 
-    init { cargar() }
-
-    // si falla la carga mostramos el mensaje de error
-    fun cargar() {
-        _uiState.value = LeaderboardUiState.Loading
-        viewModelScope.launch {
-            _uiState.value = runCatching {
-                val todos = repository.getPlayers()
-                LeaderboardUiState.Success(todos.take(3), todos.drop(3))
-            }.getOrElse { LeaderboardUiState.Error(it.message ?: "Error al cargar") }
-        }
-    }
+    fun cargar() { retry.update { it + 1 } }
 }

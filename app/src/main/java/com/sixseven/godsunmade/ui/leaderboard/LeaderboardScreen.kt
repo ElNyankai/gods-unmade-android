@@ -8,6 +8,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.material3.Text
 import com.sixseven.godsunmade.data.model.Player
 import com.sixseven.godsunmade.ui.components.*
 import com.sixseven.godsunmade.ui.theme.GodsUnmadeTheme
@@ -21,6 +22,10 @@ fun LeaderboardScreen(state: LeaderboardUiState, onRetry: () -> Unit, modifier: 
             LeaderboardUiState.Loading -> LoadingView()
             is LeaderboardUiState.Error -> ErrorView(state.mensaje, onRetry)
             is LeaderboardUiState.Success -> {
+                Text(
+                    if (state.fromCache) "Resultados guardados · esperando conexión" else "Menor tiempo = mejor posición · actualizado en vivo",
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+                )
                 if (state.podio.isEmpty()) {
                     EmptyView("Aún no hay jugadores en el ranking")
                 } else LazyColumn(

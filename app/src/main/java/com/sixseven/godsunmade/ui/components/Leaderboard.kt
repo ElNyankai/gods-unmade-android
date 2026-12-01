@@ -15,11 +15,13 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import java.util.Locale
 import com.sixseven.godsunmade.data.model.Player
 import com.sixseven.godsunmade.ui.theme.*
 
-// pone punto cada tres cifras, 98000 se ve como 98.000
-fun Int.formatoPuntaje(): String = "%,d".format(this).replace(',', '.')
+// Same centisecond clock shown by the Unity game.
+fun Long.formatoTiempo(): String = String.format(Locale.ROOT, "%02d:%02d:%02d.%02d",
+    this / 3_600_000, this / 60_000 % 60, this / 1_000 % 60, this % 1_000 / 10)
 
 // el color de la medalla segun el puesto
 private fun medalla(pos: Int) = when (pos) { 1 -> Oro; 2 -> Marmol; else -> Cobre }
@@ -37,7 +39,7 @@ fun PodiumItem(player: Player, modifier: Modifier = Modifier) {
         ) { Text(player.jugador.take(1).uppercase(), style = MaterialTheme.typography.titleLarge, color = color) }
         Spacer(Modifier.height(6.dp))
         Text(player.jugador, style = MaterialTheme.typography.labelLarge, color = Marfil, maxLines = 1, overflow = TextOverflow.Ellipsis)
-        Text(player.puntaje.formatoPuntaje(), style = MaterialTheme.typography.bodySmall, color = Oro)
+        Text(player.timeMs.formatoTiempo(), style = MaterialTheme.typography.bodySmall, color = Oro)
         Spacer(Modifier.height(6.dp))
         Box(
             Modifier.fillMaxWidth().height(alto).background(OxidoOscuro, RoundedCornerShape(topStart = 4.dp, topEnd = 4.dp))
@@ -59,7 +61,7 @@ fun LeaderboardRow(player: Player, modifier: Modifier = Modifier) {
         Row(Modifier.padding(horizontal = 14.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
             Text("#${player.posicion}", style = MaterialTheme.typography.titleSmall, color = Oro, modifier = Modifier.width(48.dp))
             Text(player.jugador, style = MaterialTheme.typography.titleSmall, color = Marfil, modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
-            Text(player.puntaje.formatoPuntaje(), style = MaterialTheme.typography.titleSmall, color = Oro)
+            Text(player.timeMs.formatoTiempo(), style = MaterialTheme.typography.titleSmall, color = Oro)
         }
     }
 }

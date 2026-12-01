@@ -52,6 +52,8 @@ data class StoryChapter(
 data class Player(
     val posicion: Int,
     val jugador: String,
-    val puntaje: Int,
+    val timeMs: Long = 0,
+    val playerId: String = "",
+    val completedAt: String = "",
     val avatar: String? = null,
 )

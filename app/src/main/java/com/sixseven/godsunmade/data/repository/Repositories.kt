@@ -3,6 +3,8 @@ package com.sixseven.godsunmade.data.repository
 import com.sixseven.godsunmade.data.model.Character
 import com.sixseven.godsunmade.data.model.Player
 import com.sixseven.godsunmade.data.model.StoryChapter
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.flow
 
 // TODO: conectar a BD/API (crear Remote*Repository con Retrofit y cambiarlo en AppContainer).
 
@@ -19,6 +21,9 @@ interface StoryRepository {
 }
 
 // datos del ranking que muestra la pantalla Top
+data class LeaderboardSnapshot(val players: List<Player>, val fromCache: Boolean = false)
+
 interface LeaderboardRepository {
     suspend fun getPlayers(): List<Player>
+    fun observePlayers(): Flow<LeaderboardSnapshot> = flow { emit(LeaderboardSnapshot(getPlayers(), true)) }
 }
