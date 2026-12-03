@@ -7,12 +7,14 @@ import kotlinx.serialization.Serializable
 data class Character(
     val id: String,
     val nombre: String,
-    val registro: String,
     val tipo: String,
     val etiqueta: String? = null,
     val descripcion: String,
     val objetivo: String? = null,
     val imagen: String? = null,
+    // solo los enemigos traen resumen e historia, los demas se quedan en null
+    val resumen: String? = null,
+    val historia: String? = null,
 ) {
     val esPrincipal: Boolean get() = tipo == "principal"
     val esJefe: Boolean get() = tipo == "jefe"

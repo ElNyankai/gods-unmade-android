@@ -15,6 +15,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -39,11 +40,6 @@ fun CharacterAvatar(character: Character, modifier: Modifier = Modifier, height:
         }
         Box(Modifier.matchParentSize().background(Brush.verticalGradient(listOf(Color.Transparent, Color.Transparent, Pausa.copy(alpha = 0.7f)))))
     }
-}
-
-@Composable
-fun RegistroLabel(registro: String, modifier: Modifier = Modifier) {
-    Text("REGISTRO $registro", modifier, style = MaterialTheme.typography.labelMedium, color = Oro)
 }
 
 @Composable
@@ -82,10 +78,16 @@ fun CharacterCard(character: Character, onClick: () -> Unit, modifier: Modifier 
     ) {
         CharacterAvatar(character, height = if (character.esJefe) 240.dp else 190.dp)
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            RegistroLabel(character.registro)
             Text(character.nombre.uppercase(), style = MaterialTheme.typography.titleLarge, color = Marfil)
             if (character.etiqueta != null) TagLabel(character.etiqueta)
-            Text(character.descripcion, style = MaterialTheme.typography.bodyMedium, color = Apagado)
+            // si hay resumen mostramos solo eso (maximo 3 lineas), si no la descripcion de siempre
+            Text(
+                character.resumen ?: character.descripcion,
+                style = MaterialTheme.typography.bodyMedium,
+                color = Apagado,
+                maxLines = if (character.resumen != null) 3 else Int.MAX_VALUE,
+                overflow = TextOverflow.Ellipsis,
+            )
         }
     }
 }
@@ -103,7 +105,7 @@ fun FeaturedCharacterCard(character: Character, onClick: () -> Unit, modifier: M
         Box {
             CharacterAvatar(character, height = 300.dp)
             Text(
-                "GODS UNMADE · REGISTRO ${character.registro}",
+                "GODS UNMADE",
                 Modifier.align(Alignment.BottomStart).padding(12.dp),
                 style = MaterialTheme.typography.labelSmall,
                 color = Oro,
@@ -119,10 +121,13 @@ fun FeaturedCharacterCard(character: Character, onClick: () -> Unit, modifier: M
 }
 
 private val previewHero = Character(
-    "protagonista", "Protagonista", "001", "principal", "PERSONAJE PRINCIPAL",
-    "Es un ser semihumano marcado por grietas divinas.", "Recuperar el Aspecto Divino de Hermes.", "protagonista",
+    "aren", "Aren", "principal", "PERSONAJE PRINCIPAL",
+    "Aren es un ser semihumano marcado por grietas divinas.", "Recuperar el Aspecto Divino de Hermes.", "protagonista",
 )
-private val previewBoss = Character("custodio", "Custodio", "005", "jefe", "JEFE DE LA DEMO", "Guardián principal de la demo.", null, "custodio")
+private val previewBoss = Character(
+    "phylax", "Phylax", "jefe", "JEFE DE LA DEMO", "Guardián principal de la demo.", null, "phylax",
+    resumen = "Resumen corto de la historia del guardián, se corta a las tres lineas con puntos suspensivos.",
+)
 
 @Preview(showBackground = true, backgroundColor = 0xFF100C12)
 @Composable

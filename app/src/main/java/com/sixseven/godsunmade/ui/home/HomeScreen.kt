@@ -65,7 +65,7 @@ private fun HomeContent(state: HomeUiState.Success, onNavigate: (String) -> Unit
         Text(state.logline, Modifier.padding(horizontal = 16.dp), style = MaterialTheme.typography.bodyLarge, color = Apagado)
         SectionTitle("Explora", Modifier.padding(horizontal = 16.dp))
         Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            QuickAccess("Personajes", "Protagonista, enemigos y guardianes", "☉") { onNavigate(Routes.CHARACTERS) }
+            QuickAccess("Personajes", "Aren, enemigos y guardianes", "☉") { onNavigate(Routes.CHARACTERS) }
             QuickAccess("Historia", "Capítulos del universo", "✦") { onNavigate(Routes.STORY) }
             QuickAccess("Top Global", "Ranking de jugadores", "♛") { onNavigate(Routes.LEADERBOARD) }
         }

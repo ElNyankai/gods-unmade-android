@@ -32,14 +32,14 @@ fun CharactersScreen(
             ) {
                 item {
                     LoreHeader(
-                        "Registro de personajes", "Personajes",
+                        "Guía de personajes", "Personajes",
                         "Un ser semihumano marcado por grietas divinas, capaz de encontrar y restaurar los Aspectos Divinos perdidos. Su recorrido comienza en Camino Roto, entre ruinas y santuarios.",
                     )
                 }
                 if (state.principal != null) {
                     item {
                         Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            SectionTitle("Protagonista", subtitle = "Registro principal")
+                            SectionTitle("Aren", subtitle = "Protagonista")
                             FeaturedCharacterCard(state.principal, onClick = { onCharacterClick(state.principal.id) })
                         }
                     }
@@ -66,7 +66,7 @@ private fun CharactersPreview() = GodsUnmadeTheme {
     CharactersScreen(
         CharactersUiState.Success(
             null,
-            listOf(Character("minotauro", "Minotauro", "002", "enemigo", null, "Enemigo terrestre pesado.", null, "minotauro")),
+            listOf(Character("minotauro", "Minotauro", "enemigo", null, "Enemigo terrestre pesado.", null, "minotauro")),
         ), {}, {},
     )
 }

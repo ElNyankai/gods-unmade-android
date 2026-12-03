@@ -37,10 +37,10 @@ Los Aspectos perdidos sobreviven como **Vestigios**: condensaciones inestables d
 
 - Un dios no puede borrar impunemente una ley física; puede desordenar sus correspondencias y modos de intervención.
 - Nadie regresa de la muerte ordinaria simplemente porque un Aspecto sea restaurado. El mundo admite duelo, no resurrecciones gratuitas.
-- El protagonista no **roba** los poderes de Hermes ni sustituye a los dioses: al reparar un vínculo, conserva una **huella compartida** de su función, que puede expresarse como habilidad.
+- Aren no **roba** los poderes de Hermes ni sustituye a los dioses: al reparar un vínculo, conserva una **huella compartida** de su función, que puede expresarse como habilidad.
 - Un vínculo restaurado con violencia vuelve a quedar vulnerable; la reparación duradera necesita reconocer lo ocurrido y aceptar la voluntad de quienes estaban implicados.
 - La memoria puede perderse, alterarse u ocultarse, pero no constituye una prueba perfecta. Los documentos, las personas y las consecuencias materiales se contrastan.
-- El pacto puede cambiar; no hay profecía inmutable que obligue al protagonista a obedecer un destino predeterminado.
+- El pacto puede cambiar; no hay profecía inmutable que obligue a Aren a obedecer un destino predeterminado.
 - La magia no soluciona automáticamente la responsabilidad política, el hambre, el duelo ni el daño físico ya causado.
 
 ## 4. La cláusula olvidada
@@ -113,7 +113,7 @@ Su último conflicto es moral, no solamente físico. Puede ayudar a detener la f
 
 ## 11. El Testigo Abierto
 
-El personaje jugable es conocido al principio como **el Testigo**. **Aren** es un nombre de trabajo que una persona viva le ofrece más adelante; puede modificarse cuando cerremos su diseño. No es hijo de Zeus, un dios secreto, un héroe profetizado ni la reencarnación de alguien a quien deba sustituir.
+El personaje jugable es conocido al principio como **el Testigo**. Su nombre es **Aren**, el que una persona viva le ofrece más adelante y el que usan la app y la web. No es hijo de Zeus, un dios secreto, un héroe profetizado ni la reencarnación de alguien a quien deba sustituir.
 
 Su origen se remonta a la Tablilla Blanca que Hestia resguardó. Durante 83 años conservó, sin palabras, las decisiones que Elethra todavía no había tenido ocasión de tomar. Cuando Calíone arrancó el Paso de Hermes, se abrió la antigua vía de comunicación con esa tablilla. El testimonio incompleto se condensó alrededor de arcilla cocida, tela funeraria, polvo y la forma aprendida de incontables gestos humanos. **Nació una persona nueva, no un muerto resucitado.**
 
@@ -121,7 +121,7 @@ Es semihumano porque tiene cuerpo y conciencia, pero su existencia no procede de
 
 ### Por qué puede restaurar Aspectos
 
-Todo ser reconocido por la Concordancia tiene una identidad relativamente cerrada. El protagonista es un **Nombre Abierto**: una vida que el pacto no sabe asignar exclusivamente ni a un dios ni a una comunidad determinada. Puede escuchar un Vestigio sin apropiárselo, alojar temporalmente sus tres testimonios y devolverlos a una relación libre. Al repararla queda en su ser una **huella de tránsito**, utilizable como habilidad.
+Todo ser reconocido por la Concordancia tiene una identidad relativamente cerrada. Aren es un **Nombre Abierto**: una vida que el pacto no sabe asignar exclusivamente ni a un dios ni a una comunidad determinada. Puede escuchar un Vestigio sin apropiárselo, alojar temporalmente sus tres testimonios y devolverlos a una relación libre. Al repararla queda en su ser una **huella de tránsito**, utilizable como habilidad.
 
 No es ilimitado: no puede conservar arbitrariamente todos los poderes de todos los dioses, rehacer almas destruidas ni forzar acuerdos honestos. Las huellas se mantienen mientras existan relaciones reparadas que las sostengan. Cerca del final deberá decidir qué hacer con su condición excepcional.
 
@@ -232,7 +232,7 @@ El juego comienza con una breve secuencia: una persona trata de recorrer un puen
 
 Dámaris encuentra a la criatura cerca del Atrio y, en vez de denunciarla como mal augurio, le ofrece refugio. Una caravana de mensajeros no ha regresado. El camino está abierto, pero sus viajeros no consiguen completarlo. Dámaris pide investigar el Santuario de las Calzadas.
 
-El protagonista aprende a desplazarse, observar rastros, defenderse y combatir anomalías nacidas de relaciones rotas. Nadie explica toda la cosmología en una escena introductoria: el jugador comprende primero lo que está dejando de funcionar.
+Aren aprende a desplazarse, observar rastros, defenderse y combatir anomalías nacidas de relaciones rotas. Nadie explica toda la cosmología en una escena introductoria: el jugador comprende primero lo que está dejando de funcionar.
 
 ## 17. Acto I — El camino que no termina (Hermes)
 
@@ -266,7 +266,7 @@ En las Forjas de la Unión, un registro de fabricación relaciona la Aguja de la
 
 La Acrópolis confirma la participación de Atenea. Ella no actúa como «diosa malvada de la razón»; presenta los informes, muestra el temor real a otra guerra divina y finalmente reconoce que calculó vidas como si fueran cifras intercambiables.
 
-Hera ofrece una prueba de que el decreto nunca fue un acuerdo legítimo: **faltó la voz mortal**. Esto distingue una ley de una imposición. El protagonista puede recuperar una fórmula antigua incompleta; todavía necesita descubrir dónde quedó el testimonio humano perdido.
+Hera ofrece una prueba de que el decreto nunca fue un acuerdo legítimo: **faltó la voz mortal**. Esto distingue una ley de una imposición. Aren puede recuperar una fórmula antigua incompleta; todavía necesita descubrir dónde quedó el testimonio humano perdido.
 
 ## 21. Acto V — Los nombres que Hades se negó a cerrar
 
@@ -282,7 +282,7 @@ El Testigo entra en la Hora Inconclusa. Calíone describe el proyecto que inici�
 
 Calíone le pide colaborar con la Separación Total. Dice que sin dioses no volverá a repetirse la Tacha. El Testigo ve también la otra parte de su experimento: aldeas aisladas, vínculos desgarrados y muertos causados por una liberación que nadie pudo aceptar o rechazar. Rechazar el antiguo monopolio no exige aprobar su solución.
 
-En este punto el protagonista no elige simplemente entre Zeus y Calíone. Sale a buscar la cláusula perdida con una pregunta distinta: **¿se puede restaurar una relación cambiando a quién pertenece el derecho a definirla?**
+En este punto Aren no elige simplemente entre Zeus y Calíone. Sale a buscar la cláusula perdida con una pregunta distinta: **¿se puede restaurar una relación cambiando a quién pertenece el derecho a definirla?**
 
 ## 23. Acto VII — El juicio de los inmortales
 
@@ -290,7 +290,7 @@ En el Umbral del Olimpo, Zeus insiste en que el pacto antiguo evitó guerras ent
 
 Hermes acepta devolver a los mortales la capacidad de decidir cómo se sostienen sus caminos. Atenea admite que la protección sin consentimiento se transforma en encierro. Hefesto participa en desmontar el mecanismo que hizo posible la Tacha. Poseidón, Hades y otros dioses discuten los términos. **No todos están de acuerdo de inmediato.** El nuevo mundo no depende de que Zeus se vuelva súbitamente bondadoso.
 
-Calíone llega y activa la Aguja para romper el núcleo de la Concordancia antes de que los dioses recuperen su autoridad. El conflicto final combina enfrentamiento y decisión: el protagonista protege a los testigos necesarios para realizar una **transformación del pacto**, no una restauración ciega ni una destrucción total.
+Calíone llega y activa la Aguja para romper el núcleo de la Concordancia antes de que los dioses recuperen su autoridad. El conflicto final combina enfrentamiento y decisión: Aren protege a los testigos necesarios para realizar una **transformación del pacto**, no una restauración ciega ni una destrucción total.
 
 ## 24. Desenlace canónico propuesto — La Concordancia Abierta
 
@@ -300,7 +300,7 @@ La Concordancia se convierte en **Concordancia Abierta**: los dioses conservan i
 
 Al desmantelar la Aguja, Calíone recupera un límite humano a su existencia. No muere automáticamente ni es absuelta: acepta testificar sobre Elethra y deberá responder ante comunidades dañadas por su campaña. Hades y Perséfone liberan a los pendientes hacia su despedida, después de que sus nombres hayan sido reconocidos. **Nera no vuelve a la vida.** Elethra queda inscrita otra vez en la historia, aunque sus habitantes y edificios no reaparecen intactos.
 
-El Testigo deja de ser necesario como depósito excepcional de los Aspectos: las huellas sostenidas solo por su existencia pasan a sostenerse por relaciones libres. Puede perder su colección de dones al concluir la historia, pero **no pierde su vida ni su conciencia**. Acepta un nombre ofrecido, Aren si conservamos esa elección, y puede habitar el mundo sin ser una herramienta de dioses ni una respuesta a la venganza de Calíone.
+El Testigo deja de ser necesario como depósito excepcional de los Aspectos: las huellas sostenidas solo por su existencia pasan a sostenerse por relaciones libres. Puede perder su colección de dones al concluir la historia, pero **no pierde su vida ni su conciencia**. Acepta un nombre ofrecido, Aren, y puede habitar el mundo sin ser una herramienta de dioses ni una respuesta a la venganza de Calíone.
 
 Última imagen propuesta: un camino reparado en el que no se ha erigido un nuevo trono. Un viajero pregunta si puede pasar. Nadie exige que primero pronuncie el nombre de un dios. El camino lleva, por fin, a alguna parte.
 
@@ -316,7 +316,7 @@ Se podrían imaginar «Restauración del Trono» y «Separación Total» como re
 
 ## 25. Las cartas que nadie recibió — Hermes / Dámaris
 
-El protagonista encuentra cartas sin destinatario y localiza a quién estaban destinadas. Una de ellas fue enviada por una mujer que intentaba avisar a su hermana antes de la Tacha. El jugador no puede entregar la carta al pasado, pero puede devolver a una familia un nombre que faltaba en su genealogía. **Función:** mostrar que reparar un camino no repara automáticamente el tiempo perdido. **Recompensa posible:** atajo, registro narrativo o pequeño recuerdo, no nueva habilidad obligatoria.
+Aren encuentra cartas sin destinatario y localiza a quién estaban destinadas. Una de ellas fue enviada por una mujer que intentaba avisar a su hermana antes de la Tacha. El jugador no puede entregar la carta al pasado, pero puede devolver a una familia un nombre que faltaba en su genealogía. **Función:** mostrar que reparar un camino no repara automáticamente el tiempo perdido. **Recompensa posible:** atajo, registro narrativo o pequeño recuerdo, no nueva habilidad obligatoria.
 
 ## 26. La cosecha de los ausentes — Deméter / aldeanos
 
@@ -362,7 +362,7 @@ Aparecen pequeños hogares encendidos en casas vacías. Cada uno corresponde a u
 
 ## 34. Qué son los enemigos comunes
 
-Las rupturas violentas dejan **Restos de Función**: impulsos de una relación que conservan movimiento sin finalidad ni testigo. Pueden convertirse en enemigos físicos sin implicar que el protagonista esté matando a habitantes inocentes.
+Las rupturas violentas dejan **Restos de Función**: impulsos de una relación que conservan movimiento sin finalidad ni testigo. Pueden convertirse en enemigos físicos sin implicar que Aren esté matando a habitantes inocentes.
 
 - **Pasos Huecos:** siluetas de polvo y sandalia que repiten trayectos imposibles; primer enemigo simple de la demo.
 - **Vigías sin Mandato:** guardianes construidos para proteger, pero incapaces de reconocer a quién deben proteger.
@@ -371,6 +371,58 @@ Las rupturas violentas dejan **Restos de Función**: impulsos de una relación q
 - **Trazos de la Tacha:** cortes errantes de arcilla, sombra y escritura; formas más próximas a la Aguja.
 
 Algunos jefes pueden representar una función desbocada —un portero que impide todos los cruces, un centinela que no sabe rendirse— y se comprenden mejor cuando su mecánica expresa su problema narrativo. La primera demo solo necesita **uno** bien integrado y, opcionalmente, una versión más fuerte de esa familia.
+
+### Bestiario de la demo: historias de los enemigos (propuesta pendiente de aprobación)
+
+Estas historias amplían a los cuatro enemigos de la demo con base en la mitología griega. Son **propuestas pendientes de aprobación**, igual que el resto del lore v1.0, y evitan revelar secretos protegidos por la advertencia de spoilers. Cada uno es, en términos del lore, un Resto de Función: Phylax encarna a un **Vigía sin Mandato**.
+
+**Minotauro.** *Propuesta pendiente de aprobación.*
+
+Hijo de un toro surgido del mar y de una reina maldita, vivió encerrado en un laberinto de piedra. Hoy su eco ronda las ruinas, repitiendo una embestida cuyo motivo nadie recuerda.
+
+Los griegos contaban que Minos, rey de Creta, pidió a Poseidón una señal de su favor y el dios envió un toro blanco desde el mar. Minos prometió sacrificarlo y no lo hizo, y la maldición cayó sobre su casa.
+
+De esa maldición nació el Minotauro, mitad hombre y mitad toro. Dédalo, el artesano, construyó el Laberinto para ocultarlo, y Atenas enviaba jóvenes como tributo hasta que Teseo lo venció con el hilo de Ariadna.
+
+En Gods Unmade, la criatura que enfrentas no es aquel monstruo, sino el eco de una promesa rota entre un dios, un rey y una ciudad. Cuando los Aspectos se desprenden, esos vínculos sin cerrar conservan el movimiento y pierden el sentido; por eso embiste siempre igual, sin saber a quién espera.
+
+Quien aprenda su ritmo entenderá algo del mito: el laberinto no era solo piedra, también era una manera de no mirar lo que se había hecho. Su hacha sigue siendo la misma, hecha para un tributo que ya nadie paga.
+
+**Arpía.** *Propuesta pendiente de aprobación.*
+
+Las arpías eran los vientos que arrebataban y castigaban por orden de los dioses. Esta, sin nadie que le diga qué llevarse, ronda las ruinas desde lo alto y cae sobre quien pasa.
+
+En la mitología griega, las arpías ("las que arrebatan") eran espíritus alados, mitad mujer y mitad ave. Se las recuerda sobre todo por Fineo, un rey adivino castigado por los dioses: cada vez que iba a comer, ellas bajaban y le robaban o ensuciaban la mesa.
+
+Los Argonautas lo liberaron cuando los hijos del viento Bóreas las persiguieron por el cielo. Las arpías no eran crueles por gusto: cumplían un encargo, el de llevarse lo que los dioses señalaban, y eso las unía a Zeus, que las enviaba, y al viento, que les daba alas.
+
+Aquí, la Arpía es lo que queda de ese encargo cuando nadie lo sostiene. Vuela en círculos sobre pasillos y santuarios y ataca desde distintos ángulos, porque su oficio era caer sobre algo que ya no está.
+
+Para el jugador es una lección de movimiento: mirar arriba, calcular la caída y responder en todas las direcciones. Para el mundo es una señal de que hasta los mensajeros del cielo necesitan que alguien les diga a dónde ir.
+
+**Medusa.** *Propuesta pendiente de aprobación.*
+
+De doncella consagrada a monstruo de mirada petrificante, Medusa es la figura griega del castigo injusto. Su eco serpentino espera en las ruinas como una amenaza que ya no sabe contra quién dirigirse.
+
+Según Ovidio, Medusa era una joven hermosa que servía en el templo de Atenea. Poseidón la ofendió dentro del recinto sagrado y, en lugar de castigarlo a él, la diosa convirtió sus cabellos en serpientes y dio a su mirada el poder de volver piedra a quien la sostuviera.
+
+Medusa vivió después en el extremo del mundo con sus hermanas, las Gorgonas. El héroe Perseo, guiado por Atenea y Hermes y armado con un escudo pulido, la derrotó sin mirarla de frente y llevó su cabeza a la diosa, que la colocó en su égida.
+
+La Medusa de Gods Unmade no es la mujer ni la víctima de aquel mito, sino lo que sobrevive cuando una relación se rompe a medias: una protección que se volvió amenaza. Su cuerpo de serpiente guarda el cuidado y el miedo con que alguna vez se defendió un templo.
+
+Aunque se mueve con calma entre las columnas, es una amenaza intermedia: no persigue, espera. El jugador debe aprender a no acercarse con prisa y a medir el espacio antes de atacar.
+
+**Phylax.** *Propuesta pendiente de aprobación.*
+
+"Phylax" significa guardián en griego. Es el gran vigilante de la primera región: una figura de luz y piedra que sigue cumpliendo su guardia mucho después de que nadie le dé la orden de abrir o de cerrar.
+
+La palabra griega phýlax nombra al centinela, al que protege una puerta, un tesoro o una frontera. La mitología está llena de guardianes así: Cerbero, el perro de tres cabezas que vigilaba las puertas del Hades; Ladón, la serpiente que cuidaba las manzanas de las Hespérides; y Talos, el gigante de bronce que recorría Creta tres veces al día.
+
+Todos compartían una virtud y una condena: eran fieles a su encargo. Un guardián no decide a quién deja pasar, obedece. Por eso muchas historias de héroes son la de alguien que descubre el punto débil de un vigilante que no sabe dejar de vigilar.
+
+El Phylax de Gods Unmade fue levantado para proteger un camino sagrado, de esos donde el viaje mismo era un acto de culto. Cuando los Aspectos Divinos empiezan a perderse, la orden que lo sostenía se rompe, pero su cuerpo de piedra, luz y espada no sabe hacer otra cosa que custodiar.
+
+Es el desafío más importante de esta primera región: un enemigo que no actúa por odio, sino por deber. Vencerlo no es destruir una amenaza, sino cerrar una guardia que llevaba demasiado tiempo abierta.
 
 ## 35. Cultura cotidiana
 
@@ -479,7 +531,7 @@ Casi todo puede implementarse inicialmente con placeholders, colisiones, un par 
 5. **Aren/el Testigo no es un dios disfrazado ni el único heredero legítimo del trono.** Su peculiaridad proviene de ser una vida nueva nacida del derecho a elegir.
 6. **Hades no resucita a Elethra.** Reconocer nombres permite despedidas y verdad histórica, no restituye 83 años de vidas.
 7. **Hestia conservó una oportunidad, no un plan infalible.** Su intervención pasada no le otorga derecho a manipular toda la aventura.
-8. **Los mortales participan en el desenlace.** Un dios y el protagonista no pueden firmar la libertad de todos por representación mágica.
+8. **Los mortales participan en el desenlace.** Un dios y Aren no pueden firmar la libertad de todos por representación mágica.
 9. **Restaurar no es retroceder.** El final transforma el pacto y conserva consecuencias.
 10. **El mapa debe poder recorrerse lógicamente.** Cada habilidad nueva se consigue antes de exigirla en el camino principal, con posibilidad de atajos y retornos.
 11. **No todas las entidades del mito deben aparecer.** Elegir dioses por su función dramática y por viabilidad de producción.
@@ -511,10 +563,10 @@ La Concordancia Abierta puede despertar conflictos nuevos: regiones que renuncia
 - Hestia, la Tablilla Blanca y el Testigo como Nombre Abierto.
 - Dámaris, Myrto, Ferón y los personajes de apoyo.
 - Regiones, subtramas, orden narrativo, revelaciones y Concordancia Abierta como final.
-- «Aren» como nombre opcional/provisional del protagonista.
+- «Aren» como nombre del personaje jugable (el Testigo).
 
 ## Aún sujeto a diseño práctico
-- Apariencia final y nombre definitivo del protagonista.
+- Apariencia final de Aren.
 - Cantidad de dioses y regiones que aparecerán físicamente.
 - Orden exacto de habilidades después de Hermes.
 - Mapa real, enemigos, jefes y duración del juego completo.

@@ -1,52 +1,55 @@
 [
   {
-    "id": "protagonista",
-    "nombre": "Protagonista",
-    "registro": "001",
+    "id": "aren",
+    "nombre": "Aren",
     "tipo": "principal",
     "etiqueta": "PERSONAJE PRINCIPAL",
-    "descripcion": "Es un ser semihumano marcado por grietas divinas que posee la capacidad de encontrar y restaurar los Aspectos Divinos perdidos. Su misión lo lleva a recorrer ruinas y santuarios para recuperar estos fragmentos y avanzar por el mundo.",
+    "descripcion": "Aren es un ser semihumano marcado por grietas divinas que posee la capacidad de encontrar y restaurar los Aspectos Divinos perdidos. Su misión lo lleva a recorrer ruinas y santuarios para recuperar estos fragmentos y avanzar por el mundo.",
     "objetivo": "Recuperar el Aspecto Divino de Hermes para desbloquear el dash, acceder a nuevas rutas y continuar su recorrido.",
     "imagen": "protagonista"
   },
   {
     "id": "minotauro",
     "nombre": "Minotauro",
-    "registro": "002",
     "tipo": "enemigo",
     "etiqueta": null,
     "descripcion": "Enemigo terrestre pesado que obliga al jugador a aprender el ritmo del combate y a esquivar sus ataques.",
     "objetivo": null,
-    "imagen": "minotauro"
+    "imagen": "minotauro",
+    "resumen": "Hijo de un toro surgido del mar y de una reina maldita, vivió encerrado en un laberinto de piedra. Hoy su eco ronda las ruinas, repitiendo una embestida cuyo motivo nadie recuerda.",
+    "historia": "Los griegos contaban que Minos, rey de Creta, pidió a Poseidón una señal de su favor y el dios envió un toro blanco desde el mar. Minos prometió sacrificarlo y no lo hizo, y la maldición cayó sobre su casa.\n\nDe esa maldición nació el Minotauro, mitad hombre y mitad toro. Dédalo, el artesano, construyó el Laberinto para ocultarlo, y Atenas enviaba jóvenes como tributo hasta que Teseo lo venció con el hilo de Ariadna.\n\nEn Gods Unmade, la criatura que enfrentas no es aquel monstruo, sino el eco de una promesa rota entre un dios, un rey y una ciudad. Cuando los Aspectos se desprenden, esos vínculos sin cerrar conservan el movimiento y pierden el sentido; por eso embiste siempre igual, sin saber a quién espera.\n\nQuien aprenda su ritmo entenderá algo del mito: el laberinto no era solo piedra, también era una manera de no mirar lo que se había hecho. Su hacha sigue siendo la misma, hecha para un tributo que ya nadie paga."
   },
   {
     "id": "arpia",
     "nombre": "Arpía",
-    "registro": "003",
     "tipo": "enemigo",
     "etiqueta": null,
     "descripcion": "Enemigo volador que presiona al jugador desde el aire y permite practicar ataques en distintas direcciones.",
     "objetivo": null,
-    "imagen": "arpia"
+    "imagen": "arpia",
+    "resumen": "Las arpías eran los vientos que arrebataban y castigaban por orden de los dioses. Esta, sin nadie que le diga qué llevarse, ronda las ruinas desde lo alto y cae sobre quien pasa.",
+    "historia": "En la mitología griega, las arpías (\"las que arrebatan\") eran espíritus alados, mitad mujer y mitad ave. Se las recuerda sobre todo por Fineo, un rey adivino castigado por los dioses: cada vez que iba a comer, ellas bajaban y le robaban o ensuciaban la mesa.\n\nLos Argonautas lo liberaron cuando los hijos del viento Bóreas las persiguieron por el cielo. Las arpías no eran crueles por gusto: cumplían un encargo, el de llevarse lo que los dioses señalaban, y eso las unía a Zeus, que las enviaba, y al viento, que les daba alas.\n\nAquí, la Arpía es lo que queda de ese encargo cuando nadie lo sostiene. Vuela en círculos sobre pasillos y santuarios y ataca desde distintos ángulos, porque su oficio era caer sobre algo que ya no está.\n\nPara el jugador es una lección de movimiento: mirar arriba, calcular la caída y responder en todas las direcciones. Para el mundo es una señal de que hasta los mensajeros del cielo necesitan que alguien les diga a dónde ir."
   },
   {
     "id": "medusa",
     "nombre": "Medusa",
-    "registro": "004",
     "tipo": "enemigo",
     "etiqueta": null,
     "descripcion": "Enemigo serpentino que aporta variedad visual y representa una amenaza intermedia dentro de las ruinas.",
     "objetivo": null,
-    "imagen": "medusa"
+    "imagen": "medusa",
+    "resumen": "De doncella consagrada a monstruo de mirada petrificante, Medusa es la figura griega del castigo injusto. Su eco serpentino espera en las ruinas como una amenaza que ya no sabe contra quién dirigirse.",
+    "historia": "Según Ovidio, Medusa era una joven hermosa que servía en el templo de Atenea. Poseidón la ofendió dentro del recinto sagrado y, en lugar de castigarlo a él, la diosa convirtió sus cabellos en serpientes y dio a su mirada el poder de volver piedra a quien la sostuviera.\n\nMedusa vivió después en el extremo del mundo con sus hermanas, las Gorgonas. El héroe Perseo, guiado por Atenea y Hermes y armado con un escudo pulido, la derrotó sin mirarla de frente y llevó su cabeza a la diosa, que la colocó en su égida.\n\nLa Medusa de Gods Unmade no es la mujer ni la víctima de aquel mito, sino lo que sobrevive cuando una relación se rompe a medias: una protección que se volvió amenaza. Su cuerpo de serpiente guarda el cuidado y el miedo con que alguna vez se defendió un templo.\n\nAunque se mueve con calma entre las columnas, es una amenaza intermedia: no persigue, espera. El jugador debe aprender a no acercarse con prisa y a medir el espacio antes de atacar."
   },
   {
-    "id": "custodio",
-    "nombre": "Custodio",
-    "registro": "005",
+    "id": "phylax",
+    "nombre": "Phylax",
     "tipo": "jefe",
     "etiqueta": "JEFE DE LA DEMO",
     "descripcion": "Guardián principal de la demo y el desafío más importante antes del cierre narrativo de esta primera región.",
     "objetivo": null,
-    "imagen": "custodio"
+    "imagen": "phylax",
+    "resumen": "\"Phylax\" significa guardián en griego. Es el gran vigilante de la primera región: una figura de luz y piedra que sigue cumpliendo su guardia mucho después de que nadie le dé la orden de abrir o de cerrar.",
+    "historia": "La palabra griega phýlax nombra al centinela, al que protege una puerta, un tesoro o una frontera. La mitología está llena de guardianes así: Cerbero, el perro de tres cabezas que vigilaba las puertas del Hades; Ladón, la serpiente que cuidaba las manzanas de las Hespérides; y Talos, el gigante de bronce que recorría Creta tres veces al día.\n\nTodos compartían una virtud y una condena: eran fieles a su encargo. Un guardián no decide a quién deja pasar, obedece. Por eso muchas historias de héroes son la de alguien que descubre el punto débil de un vigilante que no sabe dejar de vigilar.\n\nEl Phylax de Gods Unmade fue levantado para proteger un camino sagrado, de esos donde el viaje mismo era un acto de culto. Cuando los Aspectos Divinos empiezan a perderse, la orden que lo sostenía se rompe, pero su cuerpo de piedra, luz y espada no sabe hacer otra cosa que custodiar.\n\nEs el desafío más importante de esta primera región: un enemigo que no actúa por odio, sino por deber. Vencerlo no es destruir una amenaza, sino cerrar una guardia que llevaba demasiado tiempo abierta."
   }
 ]

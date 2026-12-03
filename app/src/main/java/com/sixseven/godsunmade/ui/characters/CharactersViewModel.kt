@@ -33,7 +33,7 @@ class CharactersViewModel(private val repository: CharactersRepository) : ViewMo
         _uiState.value = CharactersUiState.Loading
         viewModelScope.launch {
             _uiState.value = runCatching {
-                val todos = repository.getCharacters().sortedBy { it.registro }
+                val todos = repository.getCharacters()
                 CharactersUiState.Success(todos.firstOrNull { it.esPrincipal }, todos.filterNot { it.esPrincipal })
             }.getOrElse { CharactersUiState.Error(it.message ?: "Error al cargar") }
         }

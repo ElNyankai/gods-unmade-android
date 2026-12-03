@@ -32,12 +32,23 @@ fun CharacterDetailScreen(
                 Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
                     CharacterAvatar(p, height = 340.dp)
                     Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                        RegistroLabel(p.registro)
                         Text(p.nombre.uppercase(), style = MaterialTheme.typography.headlineMedium, color = Marfil)
                         if (p.etiqueta != null) TagLabel(p.etiqueta)
                         OrnamentDivider(Modifier.padding(vertical = 4.dp))
                         Text(p.descripcion, style = MaterialTheme.typography.bodyLarge, color = Apagado)
                         if (p.objetivo != null) ObjectiveBlock(p.objetivo)
+                        // los enemigos tienen historia, los demas no
+                        if (p.historia != null) {
+                            Spacer(Modifier.height(8.dp))
+                            SectionTitle("Historia")
+                            // los parrafos vienen separados por una linea en blanco
+                            Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                                p.historia.split("\n\n").forEach {
+                                    Text(it, style = MaterialTheme.typography.bodyLarge, color = Marfil)
+                                }
+                            }
+                            Spacer(Modifier.height(16.dp))
+                        }
                     }
                 }
             }
@@ -48,6 +59,9 @@ fun CharacterDetailScreen(
 @Preview(showBackground = true, backgroundColor = 0xFF100C12)
 @Composable
 private fun CharacterDetailPreview() = GodsUnmadeTheme {
-    val c = Character("custodio", "Custodio", "005", "jefe", "JEFE DE LA DEMO", "Guardián principal de la demo.", null, "custodio")
+    val c = Character(
+        "phylax", "Phylax", "jefe", "JEFE DE LA DEMO", "Guardián principal de la demo.", null, "phylax",
+        historia = "Primer párrafo de ejemplo.\n\nSegundo párrafo de ejemplo.",
+    )
     CharacterDetailScreen(CharacterDetailUiState.Success(c), {}, {})
 }

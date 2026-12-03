@@ -25,7 +25,7 @@ fun drawableFor(name: String?): Int? = when (name) {
     "minotauro" -> R.drawable.minotauro
     "arpia" -> R.drawable.arpia
     "medusa" -> R.drawable.medusa
-    "custodio" -> R.drawable.custodio
+    "phylax" -> R.drawable.phylax
     "aspecto_hermes" -> R.drawable.aspecto_hermes
     "camino_protagonista" -> R.drawable.camino_protagonista
     "fractura_panteon" -> R.drawable.fractura_panteon
@@ -69,5 +69,5 @@ fun LoreHeader(kicker: String, title: String, body: String, modifier: Modifier =
 @Preview(showBackground = true, backgroundColor = 0xFF100C12)
 @Composable
 private fun LoreHeaderPreview() = GodsUnmadeTheme {
-    LoreHeader("Registro de personajes", "Personajes", "Un ser marcado por grietas divinas…")
+    LoreHeader("Guía de personajes", "Personajes", "Un ser marcado por grietas divinas…")
 }
